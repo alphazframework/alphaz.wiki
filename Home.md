@@ -1,3 +1,15 @@
-Welcome to the Zest! Zest is a very light-weight php framework without any depencies expect core and autoloader.
+# Welcome to the Zest wiki!
 
-Who is Zest For? Zest is for PHP developers who want to build apps instead of coding common things like validation, routing, database manipulation, etc. from scratch. Zest offers a set of well-defined toolkits that take care of those things allowing you to focus on building your app.
+## Table of Contents
+
+1. [Introduction](https://github.com/Softhub99/Zest/wiki/Welcome)
+2. [Installation](https://github.com/Softhub99/Zest/wiki/Installation)
+3. [Routing](https://github.com/Softhub99/Zest/wiki/Routing)
+4. [Controllers](https://github.com/Softhub99/Zest/wiki/Controllers)
+5. [Configuration](https://github.com/Softhub99/Zest/wiki/Configuration)
+7. [Model](https://github.com/Softhub99/Zest/wiki/Model)
+
+
+
+
+

@@ -15,7 +15,7 @@ Running Your Project With VirtualHost
 
 	    <VirtualHost *:80>
 
-	    DocumentRoot /var/www/html/blog/public
+	    DocumentRoot "/var/www/html/blog/public"
 
 	    ServerName example.com
 

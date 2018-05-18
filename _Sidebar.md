@@ -8,3 +8,4 @@
 4. [Controllers](https://github.com/Softhub99/Zest/wiki/Controllers)
 5. [Configuration](https://github.com/Softhub99/Zest/wiki/Configuration)
 7. [Model](https://github.com/Softhub99/Zest/wiki/Model)
+8. [Views](https://github.com/Softhub99/Zest/wiki/Views)

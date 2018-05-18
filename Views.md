@@ -38,4 +38,19 @@ You can access this parameter by
 	$name = $args['name'];
 
 
+# Creating a View in simple way with templating engine
+Zest support built-in tamplet engine
+you can use in simple way
+
+        echo View::RanderTemplate("Home/tamplet.php",[
+        		'name' => "malik",
+        ]);
+
+Use in view file like that
+
+		{% name %}
+
+its print malik on screen
+
+
 

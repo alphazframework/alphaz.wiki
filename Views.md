@@ -23,7 +23,7 @@ Your home controller look like that
 
 	    public function index()
 	    {
-	        echo View::View("Home/index");        
+	        echo View::view("Home/index");        
 
 	    }
 	}
@@ -42,7 +42,7 @@ You can access this parameter by
 Zest support built-in tamplet engine
 you can use in simple way
 
-        echo View::RanderTemplate("Home/tamplet.php",[
+        echo View::randerTemplate("Home/tamplet.php",[
         		'name' => "malik",
         ]);
 

@@ -10,21 +10,20 @@ it will look like that
 
 	namespace App\Models;
 
+	use Softhub99\Zest_Framework\Database\Zest\Builder as Model;
 
-	class Database extends \Softhub99\Zest_Framework\Model\Model
+	/**
+	 * Example post model
+	 *
+	 * PHP version 7.0
+	 */
+	class Post extends Model
 	{
-
-	    public static function CreateDb($name)
-	    {
-	        $db = static::Db();
-	        $db->CreateDb($name);
-	        $db->Close();
-	        return true;
-	    }
+	    protected $table = 'posts' // This is only example...
 	}
 
 # Accessing models in Controllers
 You can accesss models in following way
 `\App\Models\modalname::method(param);`
 So in our above example its look like
-`\App\Models\Database::CreateDb('Zest_Framework');`
+`\App\Models\Post::yourmethod`

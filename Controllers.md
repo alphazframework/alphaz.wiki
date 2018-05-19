@@ -11,7 +11,7 @@ You can easily create controllers in ""Zest"" Framework goto _App/Controllers/_ 
 	    public function index()
 	    {
 	    
-	        echo View::View("Home/index"); //you will learn more about view in later this is for accessing view
+	        echo View::view("Home/index"); //you will learn more about view in later this is for accessing view
 
 	    }
 	   
@@ -37,7 +37,7 @@ This is easy way for creating controllers this create home page
 		    }
 		    public function about()
 		    {
-		        echo View::SetTemplate("Home/index.html",[
+		        echo view::SetTemplate("Home/index.html",[
 		    'header' => 'PHP Tamplet engine',]); //you will learn more about view/tampleting in later this is for accessing view
 		    }    
 	    
